@@ -1,0 +1,9 @@
+
+{
+    "disk_path": ".",
+    "required_tools": [
+        "git",
+        "node",
+        "npm"
+    ]
+}

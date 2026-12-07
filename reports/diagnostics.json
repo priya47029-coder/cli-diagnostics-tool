@@ -1,0 +1,22 @@
+{
+    "operating_system": "Windows",
+    "python": {
+        "version": "3.14.6",
+        "executable": "C:\\Users\\priya\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe"
+    },
+    "disk": {
+        "total_gb": 237.23,
+        "used_gb": 134.92,
+        "free_gb": 102.3
+    },
+    "environment": {
+        "PATH": "C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\MongoDB\\Server\\8.3\\bin;c:\\Program Files\\MongoDB\\mongosh\\bin;C:\\Program Files\\Git\\cmd;C:\\Program Files\\nodejs\\;C:\\Program Files\\WSL\\;C:\\Users\\priya\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\priya\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\priya\\AppData\\Local\\Python\\bin;C:\\Users\\priya\\AppData\\Local\\Programs\\mongosh\\;C:\\Users\\priya\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;C:\\Users\\priya\\AppData\\Roaming\\npm;C:\\Users\\priya\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim",
+        "TEMP": "C:\\Users\\priya\\AppData\\Local\\Temp",
+        "USERPROFILE": "C:\\Users\\priya"
+    },
+    "developer_tools": {
+        "git": true,
+        "node": true,
+        "npm": true
+    }
+}
